@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gravyty provides AI‑powered engagement and fundraising solutions for higher education, nonprofits, and K‑12 institutions. Its platform combines virtual assistants, personalized communications, and data‑driven analytics to improve student enrollment, retention, alumni relations, and donor giving. Gravyty integrates with core campus systems and offers tools for virtual assistance, messaging, and fundraising automation, helping organizations increase impact while reducing staff workload.
+Gravyty provides an AI‑powered engagement platform for higher education and nonprofit institutions, enabling personalized real‑time interactions with students, alumni, and donors. The solution helps institutions increase enrollment, improve retention, and boost fundraising by delivering chat, voice, and messaging assistants that answer questions instantly, automate outreach, and streamline community building across campuses.
 
-**Areas:** Company · AI · HigherEducation · Fundraising · Nonprofit
+**Areas:** AI · HigherEducation · AlumniEngagement · Fundraising · SaaS
 
 ## Gravyty on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Gravyty is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [Gravyty GraphQL API](https://apis.io/apis/gravyty/gravyty-graphql-api/) — GraphQL API for Gravyty platform, provides data access for student engagement and fundraising.
+- [Gravyty API](https://apis.io/apis/gravyty/gravyty-api/) — AI‑powered engagement platform for higher education and nonprofit institutions
 
 ### Published properties
 
